@@ -1,0 +1,115 @@
+<mxfile host="app.diagrams.net" modified="2026-02-08T00:00:00.000Z" agent="5.0" etag="abc123" version="20.8.0" type="device">
+  <diagram name="Page-1" id="c4acf3e9-155e-7222-9cf6-157b1b27070e">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- Tabla USUARIO -->
+        <mxCell id="usuario_table" value="USUARIO" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="50" y="50" width="200" height="150" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="usuario_pk" value="+ user_id: INT (PK)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="usuario_table">
+          <mxGeometry y="26" width="200" height="26" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="usuario_div1" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=4;spacingRight=4;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="usuario_table">
+          <mxGeometry y="52" width="200" height="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="usuario_nombre" value="nombre: VARCHAR(100)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="usuario_table">
+          <mxGeometry y="53" width="200" height="24" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="usuario_email" value="email: VARCHAR(100)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="usuario_table">
+          <mxGeometry y="77" width="200" height="24" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="usuario_password" value="password: VARCHAR(255)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="usuario_table">
+          <mxGeometry y="101" width="200" height="24" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="usuario_saldo" value="saldo: DECIMAL(10,2)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="usuario_table">
+          <mxGeometry y="125" width="200" height="24" as="geometry"/>
+        </mxCell>
+        
+        <!-- Tabla MONEDA -->
+        <mxCell id="moneda_table" value="MONEDA" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#d4e6f1;strokeColor=#2e75b6;" vertex="1" parent="1">
+          <mxGeometry x="550" y="50" width="200" height="120" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="moneda_pk" value="+ currency_id: INT (PK)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="moneda_table">
+          <mxGeometry y="26" width="200" height="26" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="moneda_div1" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=4;spacingRight=4;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="moneda_table">
+          <mxGeometry y="52" width="200" height="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="moneda_name" value="currency_name: VARCHAR(50)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="moneda_table">
+          <mxGeometry y="53" width="200" height="24" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="moneda_symbol" value="currency_symbol: VARCHAR(10)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="moneda_table">
+          <mxGeometry y="77" width="200" height="24" as="geometry"/>
+        </mxCell>
+        
+        <!-- Tabla TRANSACCION -->
+        <mxCell id="transaccion_table" value="TRANSACCION" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="250" y="350" width="250" height="170" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="transaccion_pk" value="+ transaction_id: INT (PK)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="transaccion_table">
+          <mxGeometry y="26" width="250" height="26" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="transaccion_div1" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=4;spacingRight=4;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="transaccion_table">
+          <mxGeometry y="52" width="250" height="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="transaccion_sender" value="sender_user_id: INT (FK)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="transaccion_table">
+          <mxGeometry y="53" width="250" height="24" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="transaccion_receiver" value="receiver_user_id: INT (FK)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="transaccion_table">
+          <mxGeometry y="77" width="250" height="24" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="transaccion_currency" value="currency_id: INT (FK)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="transaccion_table">
+          <mxGeometry y="101" width="250" height="24" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="transaccion_importe" value="importe: DECIMAL(10,2)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="transaccion_table">
+          <mxGeometry y="125" width="250" height="24" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="transaccion_date" value="transaction_date: DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="transaccion_table">
+          <mxGeometry y="149" width="250" height="24" as="geometry"/>
+        </mxCell>
+        
+        <!-- Relaciones -->
+        <mxCell id="edge1" value="realiza" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;exitX=0.25;exitY=1;" edge="1" parent="1" source="usuario_table" target="transaccion_table">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="125" y="200" as="sourcePoint"/>
+            <mxPoint x="325" y="350" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="edge2" value="recibe" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;exitX=0.75;exitY=1;" edge="1" parent="1" source="usuario_table" target="transaccion_table">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="175" y="200" as="sourcePoint"/>
+            <mxPoint x="425" y="350" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="edge3" value="utiliza" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;exitX=0.5;exitY=1;" edge="1" parent="1" source="moneda_table" target="transaccion_table">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="170" as="sourcePoint"/>
+            <mxPoint x="500" y="350" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
